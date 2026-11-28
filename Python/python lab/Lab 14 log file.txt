@@ -1,0 +1,20 @@
+LIBRARY BOOK & CATEGORY MANAGER - ACTIVITY LOG
+================================================
+
+Example activity records:
+
+User viewed the library catalog.
+User added a new book record.
+Library category set updated with a new category.
+User viewed unique library categories.
+User added a category to the student wishlist.
+User ran category gap analysis.
+Category intersection calculated.
+Purchase order categories identified using set difference.
+Combined genre coverage calculated using set union.
+User exited the Library Manager.
+
+Note:
+This is an example log file. To record actual activities automatically,
+add a logging function to your Python program and call it after each
+successful operation.
